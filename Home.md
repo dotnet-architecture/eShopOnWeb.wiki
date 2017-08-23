@@ -7,4 +7,4 @@ We've created several walkthroughs to help demonstrate how easily you can deploy
 1. [Running as a Linux Container locally in VS 2017](https://github.com/dotnet-architecture/eShopOnWeb/wiki/03.-Running-Locally-on-a-Linux-Container-from-VS2017)
 1. [Deploying as a Linux Container into Azure App Service](https://github.com/dotnet-architecture/eShopOnWeb/wiki/04.-Deploying-as-a-Linux-Container-into-Azure-App-Service)
 1. [Running in a Windows Container locally in VS 2017](https://github.com/dotnet-architecture/eShopOnWeb/wiki/05.-Running-locally-on-a-Windows-Container-from-VS-2017)
-1. Deploying as a Windows Container into a Windows Container host in Azure
+1. [Deploying as a Windows Container into a Windows Container host in Azure](https://github.com/dotnet-architecture/eShopOnWeb/wiki/06.-Deploying-as-a-Windows-Container-into-a-Windows-Container-host-in-Azure)
