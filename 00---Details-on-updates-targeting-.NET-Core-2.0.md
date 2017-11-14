@@ -65,5 +65,19 @@ public class Program
                 .UseStartup<Startup>()
                 .Build();
     }
+```
+
+Note that the upgraded version of the app now makes use of CreateDefaultBuilder, which also builds the app’s configuration system and injects it into Startup’s constructor (rather than having the Startup constructor create it).
+
+# EF Core 2.0 and Value Objects
+
+Using Value Objects, you can model types that are not defined by a key, like an Entity is. Two separate instances of a value object are considered equal if all of their properties are the same. Support for value objects is added through [a new feature in EF 2.0, owned types](https://docs.microsoft.com/en-us/ef/core/what-is-new/). An physical mailing address is an example of a value object, since any two such addresses are considered to be the same as long as their properties (street, city, state, etc.) are all the same. In the eShopOnWeb sample, customer orders include a ShipToAddress, which is of type Address. This type is associated with the order as an owned type through the following configuration:
 
 ```
+// builder is an instance of EntityTypeBuilder<Order>
+builder.OwnsOne(o => o.ShipToAddress);
+```
+
+With this configuration in place, when EF Core creates the Order table in the database, it uses the following schema:
+
+
