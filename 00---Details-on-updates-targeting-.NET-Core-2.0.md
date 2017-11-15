@@ -133,7 +133,7 @@ In the generic [EF Core repository](https://github.com/dotnet-architecture/eShop
         }
 ```
 
-Migrating to Razor Pages
+# Migrating to Razor Pages
 
 The last significant update made to the sample as part of this release is the addition of a separate web project that uses Razor Pages. 
 
@@ -145,6 +145,6 @@ Although Razor Pages use fewer folders and files, they don’t suffer from a lac
 
 We hope developers will load these two web projects and see how they compare as they’re evaluating where it makes sense to start using Razor Pages in their ASP.NET Core apps.
 
-** Summary
+# Summary
 
 With the availability of ASP.NET Core 2.0 and EF Core 2.0, it’s a great time to start building apps on .NET Core. Using these frameworks and tools, developers can follow well-established principles and practices to write high-quality, testable, and maintainable software. Check out the extensive guidance offered in the Architecting Modern Web Applications with ASP.NET Core 2.0 and Azure eBook and the associated eShopOnWeb sample application to learn more.
