@@ -18,7 +18,7 @@ As applications grow in size, it can be worthwhile to break them up into several
 
 The business logic and *domain model* are kept in the ApplicationCore project. Data access and other infrastructure plumbing code belongs in the Infrastructure project. And ASP.NET Core (Web) concerns belong in the Web project. The solution also has a number of different kinds of automated tests, found in separate Test folders. Projects depend on one another and can help enforce the direction of dependencies. In this case, we don't want our business logic to depend on low level plumbing code like that found in the Infrastructure project, so we structure the dependency direction so that Infrastructure depends on Application Core. This follows the [Dependency Inversion Principle (DIP)](https://deviq.com/dependency-inversion-principle/), because the implementation code in Infrastructure implements interfaces defined in ApplicationCore. ([Learn more about SOLID Principles for C# Developers](https://www.pluralsight.com/courses/csharp-solid-principles))
 
-## ApplicationCore Project
+### ApplicationCore Project
 
 The ApplicationCore project holds the business logic for the application. This business logic is contained in a domain model - a set of classes that represent concepts in the business domain being automated. In this case, the domain model represents online store concepts like Buyers, Orders, and Baskets. These *entities* have state that is stored in a data store using EF Core, but the use of EF Core is an implementation detail that is kept out of the ApplicationCore project. Groups of related entities, like a basket and its items, are grouped together as [aggregates](https://deviq.com/aggregate-pattern/), which are retrieved and saved from persistence as a unit.
 
@@ -27,6 +27,30 @@ This project also holds the business-level interface abstractions used by the ap
 The project also holds custom exceptions, like the `BasketNotFoundException`, and domain services like the `BasketService` and `OrderService` which perform business logic but don't directly work with infrastructure like databases or files.
 
 Finally, the project's specifications are used to define different kinds of queries in a testable and reusable fashion. Each specification type defines all of the logic required to run a query using a repository.
+
+### Infrastructure Project
+
+The Infrastructure project holds the implementation details for how the application works with infrastructure concerns. Things like databases, email providers, and file systems. Low level plumbing code. Knowledge of these concerns in a separate project so they can't pollute the business/domain model that's kept in ApplicationCore, which in turns makes it much easier to write unit tests of the most valuable logic in the system, the business logic. Code that has dependencies on infrastructure can often still be tested, but usually only with integration tests, not unit tests. See [Unit Test or Integration Test and Why You Should Care](https://ardalis.com/unit-test-or-integration-test-and-why-you-should-care) to learn more about this distinction.
+
+The infrastructure concerns implemented in this project include:
+
+* Data Access using EF Core (see `CatalogContext`)
+* [Identity](https://docs.microsoft.com/en-us/aspnet/core/security/authentication/identity?view=aspnetcore-2.2&tabs=visual-studio) (also using EF Core) (see `AppIdentityDbContext`)
+* Logging (`LoggerAdapter`)
+* Email Sending (`EmailSender`)
+
+### Web Project
+
+The Web project has several features you're already familiar with from the video tutorials, but there are a few additions as well that are described here.
+
+[Areas in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/mvc/controllers/areas?view=aspnetcore-2.2) are used to organize functionality, and in this case the Identity functionality uses an Area for configuration and customization.
+
+[Extensions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods) are helper methods that can add methods to existing objects. The `Extensions` folder has two classes that contain extension methods for email sending and url generation.
+
+[Health checks](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/health-checks?view=aspnetcore-2.2) are an ASP.NET Core feature that is used to visualize the status of a web application so users (and IT staff) can determine whether the application is healthy.
+
+This application also supports running the application in a docker container, which is configured by the `Dockerfile` in the root of the project. [Learn more about hosting ASP.NET Core applications in Docker containers](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/?view=aspnetcore-2.2).
+
 
 
 
