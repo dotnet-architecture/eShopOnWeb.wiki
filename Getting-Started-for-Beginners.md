@@ -65,6 +65,10 @@ The Web project has several features you're already familiar with from the video
 
 This application also supports running the application in a docker container, which is configured by the `Dockerfile` in the root of the Web project folder. [Learn more about hosting ASP.NET Core applications in Docker containers](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/?view=aspnetcore-2.2).
 
+### Dependency Injection
+
+ASP.NET Core and this application make heavy use of a technique called [dependency injection](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection). Classes that have dependencies declare them in their constructor, following the [Explicit Dependencies Principle](https://deviq.com/explicit-dependencies-principle/). Typically, these dependencies in Web and ApplicationCore classes will be abstractions/interfaces, but sometimes implementation types are required, too (especially in Infrastructure types). Determining how the requested interfaces will map to implementation classes is handled in the `ConfigureServices` method in the Web project's `Startup.cs` file's `ConfigureServices` method.
+
 ### Test Projects
 
 This solution includes several projects that include automated tests. These tests confirm that the code in the application projects works as expected. You can [learn more about testing ASP.NET Core apps here](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test).
