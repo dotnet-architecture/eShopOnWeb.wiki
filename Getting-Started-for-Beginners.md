@@ -8,6 +8,20 @@ If you're new to building applications with ASP.NET Core and Visual Studio, go t
 
 Once you've completed this tutorial, you're ready to learn how to build real world applications using ASP.NET Core and some related technologies, as demonstrated in this eShopOnWeb reference application. Be sure to [download and review the free 100+ page eBook](https://aka.ms/webappebook), which covers high-level concepts and principles for architecting applications. The rest of this guide will provide you with additional resources to make sure you're able to quickly start understand this sample.
 
+## Getting the Code
+
+You can access the eShopOnWeb sample code on your machine by either downloading it as a ZIP file or cloning it using git. In either case, click on the `Clone or download` button on the repository's home page:
+
+![image](https://user-images.githubusercontent.com/782127/55909061-0996f700-5ba9-11e9-8924-4b02b61fe9d2.png)
+
+Then to get the ZIP file just click `Download ZIP`. Otherwise, you can click `Open in Visual Studio` or from Visual Studio 2019 you can choose `Clone or check out code` from the launch screen:
+
+![image](https://user-images.githubusercontent.com/782127/55909174-5549a080-5ba9-11e9-8364-5ac9b5d4c78e.png)
+
+and then put in `https://github.com/dotnet-architecture/eShopOnWeb` as the URL to clone.
+
+![image](https://user-images.githubusercontent.com/782127/55909229-76aa8c80-5ba9-11e9-8dab-5c48580f69ad.png)
+
 ## Solution Structure
 
 As applications grow in size, it can be worthwhile to break them up into several projects, usually based on their focus. This follows the Separation of Concerns principle, and common examples of focus for individual portions of an application are user interface (UI), business logic, and data access or infrastructure. The eShopOnWeb solution has been split up into three main application projects:
