@@ -81,4 +81,22 @@ As noted above, the Web application has authorization configured for the app usi
 
 When you run the application, click on the Login link in the site header to log in. Note that the sample comes with a user and password already set up for you, noted at the bottom of the login page: `demouser@microsoft.com` / `P@ssword1`.
 
+## Performance Considerations
 
+One final consideration this sample includes that many basic examples leave out is caching, which is used to optimize the site's performance and minimize inefficient calls to external data. The site's home page uses data in the form of a `CatalogIndexViewModel` which the Razor Page binds to in order to display data on the page. This view model is created by the `CatalogViewModelService` which in turn uses several repository types to get data from the site's configured data store and convert it into the structure the `CatalogIndexViewModel` requires. This data doesn't change often, so requesting it from the database on every request to the page is inefficient and put unnecessary load on the database server while increasing page render times for users.
+
+A common technique to address this scenario is the add caching, so that results from getting data from the data store are stored on the web server for some period of time and reused by future web requests. In this application, the caching is done by the `CachedCatalogViewModelService` which acts as a decorator or wrapper around the `CatalogViewModelService`. You can see how it is configured for use by the application in `Startup.cs`:
+
+```
+  services.AddScoped<ICatalogViewModelService, CachedCatalogViewModelService>();
+```
+
+If you wanted to disable caching for the application, you would replace this line with this one that uses the `CatalogViewModelService` directly:
+
+```
+  services.AddScoped<ICatalogViewModelService, CatalogViewModelService>();
+```
+
+## Get Help
+
+If you need help with the sample, you can [open an issue](https://github.com/dotnet-architecture/eShopOnWeb/issues). Describe the problem you're having and the steps you've taken so far to try to resolve it, and someone in the community or from Microsoft will try to help you. If your question or problem isn't specific to this sample, you may find it better to ask it on [Stackoverflow.com](https://stackoverflow.com/).
