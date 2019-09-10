@@ -1,16 +1,18 @@
+## DRAFT
+
 ## Getting the Code
 
 You can access the eShopOnWeb sample code on your machine by either downloading it as a ZIP file or cloning it using git. In either case, click on the `Clone or download` button on the repository's home page:
 
-![image](https://user-images.githubusercontent.com/782127/55909061-0996f700-5ba9-11e9-8924-4b02b61fe9d2.png)
+**IMAGE PLACEHOLDER**
 
 Then to get the ZIP file just click `Download ZIP`. Otherwise, you can click `Open in Visual Studio` or from Visual Studio 2019 you can choose `Clone or check out code` from the launch screen:
 
-![image](https://user-images.githubusercontent.com/782127/55909174-5549a080-5ba9-11e9-8364-5ac9b5d4c78e.png)
+**IMAGE PLACEHOLDER**
 
 and then put in `https://github.com/dotnet-architecture/eShopOnWeb` as the URL to clone.
 
-![image](https://user-images.githubusercontent.com/782127/55909229-76aa8c80-5ba9-11e9-8dab-5c48580f69ad.png)
+**IMAGE PLACEHOLDER**
 
 Open the eShopOnWeb.sln solution file, and then right-click on the Web project and select `Set as Startup Project`. Now you're ready to run the application.
 
