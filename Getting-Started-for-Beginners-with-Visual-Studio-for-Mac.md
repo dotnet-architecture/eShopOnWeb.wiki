@@ -92,3 +92,9 @@ If you wanted to disable caching for the application, you would replace this lin
 ## Get Help
 
 If you need help with the sample, you can [open an issue](https://github.com/dotnet-architecture/eShopOnWeb/issues). Describe the problem you're having and the steps you've taken so far to try to resolve it, and someone in the community or from Microsoft will try to help you. If your question or problem isn't specific to this sample, you may find it better to ask it on [Stackoverflow.com](https://stackoverflow.com/).
+
+## Next Steps
+
+- Working with the Project and Adding New Features using Visual Studio for Mac
+- Deploying to Azure using Visual Studio for Mac
+- Running the App in a Linux Container in Visual Studio for Mac
