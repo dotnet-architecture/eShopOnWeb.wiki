@@ -6,15 +6,15 @@ You can access the eShopOnWeb sample code on your machine by either downloading 
 
 ![eShopOnWeb GitHub Page](https://user-images.githubusercontent.com/782127/64717618-9e708a00-d492-11e9-84b4-da3adf6ca558.png)
 
-Then to get the ZIP file just click `Download ZIP`. Extract it to a folder and open the `eShopOnWeb.sln` file from Visual Studio for Mac.
+Then to get the ZIP file just click `Download ZIP`. Extract it to a folder and open the `eShopOnWeb.sln` file from Visual Studio for Mac (you should just be able to double-click on the solution file):
 
-**IMAGE PLACEHOLDER**
+![eShopOnWeb ZIP file extracted to a folder](https://user-images.githubusercontent.com/782127/64718022-64ec4e80-d493-11e9-94af-803917c54439.png)
 
-and then put in `https://github.com/dotnet-architecture/eShopOnWeb` as the URL to clone.
+If you get an error saying you don't have the necessary SDK files, make sure to download the latest .NET Core SDK from [dot.net](https://dot.net).
 
-**IMAGE PLACEHOLDER**
+![Open eShopOnWeb from VS for Mac](https://user-images.githubusercontent.com/782127/64719600-93b7f400-d496-11e9-8819-00ccbb2634ee.png)
 
-Open the eShopOnWeb.sln solution file, and then right-click on the Web project and select `Set as Startup Project`. Now you're ready to run the application.
+Once you've opened the solution, you should be ready to run the application.
 
 ## Solution Structure
 
