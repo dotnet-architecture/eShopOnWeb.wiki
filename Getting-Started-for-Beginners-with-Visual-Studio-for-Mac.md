@@ -12,7 +12,13 @@ Then to get the ZIP file just click `Download ZIP`. Extract it to a folder and o
 
 ![Open eShopOnWeb from VS for Mac](https://user-images.githubusercontent.com/782127/64719600-93b7f400-d496-11e9-8819-00ccbb2634ee.png)
 
-Once you've opened the solution, you should be ready to run the application. 
+Once you've opened the solution, there's one last step you need to take before you can run the application. Go to the Web project and right-click on it to access its Options menu. Go to Run - Configurations - Default and change the ASPNETCORE_ENVIRONMENT environment variable from "Production" to "Development" as shown here:
+
+![Web Project Options Dialog](https://user-images.githubusercontent.com/782127/64742067-ef9b7080-d4c8-11e9-8efe-20110297712f.png)
+
+Now you should be able to run the application, which will launch in a new browser instance:
+
+![eShopOnWeb running locally](https://user-images.githubusercontent.com/782127/64742210-69cbf500-d4c9-11e9-8d47-f944e57860b7.png)
 
 If you get an error saying you don't have the necessary SDK files, make sure to download the latest .NET Core SDK from [dot.net](https://dot.net).
 
