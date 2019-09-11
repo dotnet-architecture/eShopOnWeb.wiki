@@ -4,9 +4,9 @@
 
 You can access the eShopOnWeb sample code on your machine by either downloading it as a ZIP file or cloning it using git. In either case, click on the `Clone or download` button on the repository's home page:
 
-**IMAGE PLACEHOLDER**
+![eShopOnWeb GitHub Page](https://user-images.githubusercontent.com/782127/64717618-9e708a00-d492-11e9-84b4-da3adf6ca558.png)
 
-Then to get the ZIP file just click `Download ZIP`. Otherwise, you can click `Open in Visual Studio` or from Visual Studio 2019 you can choose `Clone or check out code` from the launch screen:
+Then to get the ZIP file just click `Download ZIP`. Extract it to a folder and open the `eShopOnWeb.sln` file from Visual Studio for Mac.
 
 **IMAGE PLACEHOLDER**
 
