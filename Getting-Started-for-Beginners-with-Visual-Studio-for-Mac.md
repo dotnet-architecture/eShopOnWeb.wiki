@@ -103,4 +103,4 @@ If you need help with the sample, you can [open an issue](https://github.com/dot
 
 - Working with the Project and Adding New Features using Visual Studio for Mac
 - Deploying to Azure using Visual Studio for Mac
-- Running the App in a Linux Container in Visual Studio for Mac
+- [Running the App in a Linux Container in Visual Studio for Mac](https://github.com/dotnet-architecture/eShopOnWeb/wiki/03b.-Running-Locally-on-a-Linux-Container-from-Visual-Studio-for-Mac)
