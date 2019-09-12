@@ -57,7 +57,7 @@ The infrastructure concerns implemented in this project include:
 
 ### Web Project
 
-The Web project has several features you're already familiar with from the video tutorials, but there are a few additions as well that are described here.
+The Web project has several features you're already familiar with from the [video tutorials](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-aspnet-core-ef-step-01?view=vs-2019), but there are a few additions as well that are described here.
 
 [Areas in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/mvc/controllers/areas?view=aspnetcore-2.2) are used to organize functionality, and in this case the Identity functionality uses an Area for configuration and customization.
 
