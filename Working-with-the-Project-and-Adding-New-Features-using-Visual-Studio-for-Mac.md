@@ -32,7 +32,7 @@ or
 Delivered today at 1645
 ```
 
-It's best to minimize logic in views and viewmodels, so we'll add the logic for these messages to the controller for now. Since all we have to work with at the moment is hard-coded status strings, we can create a simple helper method that uses a string as input, like this one:
+It's best to minimize logic in views and viewmodels, so we'll add the logic for these messages to the controller for now. Since all we have to work with at the moment are hard-coded status strings, we can create a simple helper method that uses a string as input, like this one:
 
 ```
 private string GetDetailedStatus(string status)
