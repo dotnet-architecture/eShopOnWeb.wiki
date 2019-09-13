@@ -1,6 +1,6 @@
-# New Feature: Track My Order
+# New Feature: Improved Order Status
 
-Let's add a new feature to the site that will allow authenticated users to view the current status of their orders. Orders should display their status on the Orders page, which should have the following options:
+Let's add a new feature to the site that will allow authenticated users to view the current status of their orders. Orders should display their status on the My Orders page and the Order Details Page. Order Status should have the following options:
 
 * Pending
 * Out for Delivery
