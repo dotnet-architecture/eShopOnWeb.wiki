@@ -122,3 +122,13 @@ Now that we have a Status property on Order, we need to use it in our UI code. B
 Now we can test the application by adding a bunch of orders and checking their order statuses:
 
 (screenshot)
+
+## Wrapping up
+
+A good idea before calling this feature complete would be to add unit tests. We could easily add unit tests for the Order entity that verify the following at minimum:
+
+* New orders have a Status and its value is Pending
+* SetStatusOutForDelivery sets Status to "Out for Delivery"
+* SetStatusDelivered sets Status to "Delivered"
+
+In addition, we could write integration tests using a test database instance that would confirm that the Status property of orders is properly saved and retrieved from the database (after we run migrations). We also could add functional tests that would confirm the status was displayed as expected on the My Orders and Order Detail pages. With these tests in place, we could be confident not only that the system works as designed today, but by running these tests as part of our build pipeline, we would also be confident that this behavior remained working through future updates without the need to manually retest it.
