@@ -16,7 +16,7 @@ We can start on this feature from either end, working from the domain model firs
 
 The My Orders page should display the current order status of each order, and should link to the order details page. This is already done, so there's nothing we need to change in MyOrders.cshtml.
 
-(screenshot)
+![My Orders view](https://user-images.githubusercontent.com/782127/64885429-250f9d80-d632-11e9-8bc7-345ad8933f70.png)
 
 The Order Details page currently just displays the order status, but not delivery estimate or actual delivery time information. The view uses this markup to display the status:
 
