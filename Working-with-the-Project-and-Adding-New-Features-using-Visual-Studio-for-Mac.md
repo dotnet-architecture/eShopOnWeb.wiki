@@ -65,9 +65,60 @@ Now we can test the UI and verify our message displays as we expect:
 In order to populate the ViewModel, we'll need to get the order status information from our domain model. So, we'll add that information. Go to the Order class in ApplicationCore - Entities - OrderAggregate, and add a new string property, Status. We can tie this to an enum or a separate entity in a future update, but for now we'll just use a string.
 
 ```
-        public string Status { get; private set; }
+        public string Status { get; private set; } = "Pending";
 ```
 
 ## Update the Database
 
 Since we're using the EF Core InMemory database, we don't need to update the database just yet. When we're ready to test this with a real database, or before going to production, we would add new migrations using the instructions in [the project README](https://github.com/dotnet-architecture/eShopOnWeb/blob/master/README.md) and then call `dotnet ef database update` with the appropriate arguments to apply the changes.
+
+## Setting the Values
+
+Currently there is no logic to set the order status after it's been created, so it will always be "Pending". A real application would likely get updates from some external service based on notifications or events sent to it by a shipping provider. For this demo, we'll just set the status when the order is created, so we can see that our changes to the UI work correctly with data from the model.
+
+Orders are created in the ApplicationCore - Services - OrderService class. We can set the status right after the order is created, but before it's added to the repository:
+
+```
+     var order = new Order(basket.BuyerId, shippingAddress, items);
+
+     await _orderRepository.AddAsync(order);
+```
+
+Note that we made the Status property read only by using a private set method. We want to promote encsapsulation and we don't want to allow any part of our application to set the status to any value desired. Instead, we are going to expose two methods that will update the status to specific values ("Out for Delivery" and "Delivered"). Update the Order class by adding these two methods:
+
+```
+        public void SetStatusOutForDelivery()
+        {
+            Status = "Out for Delivery";
+        }
+
+        public void SetStatusDelivered()
+        {
+            Status = "Delivered";
+        }
+```
+Now all that's left is to call these methods some of the time before saving new orders. We can do that based on the system clock just for demo purposes:
+```
+        int currentSecond = DateTime.Now.Second;
+        if(currentSecond % 3 == 1)
+        {
+            order.SetStatusOutForDelivery();
+        }
+        if(currentSecond % 3 == 2)
+        {
+            order.SetStatusDelivered();
+        }
+```
+This will update the status from Pending 2/3 of the time based on the value of the "seconds" component of the current time (0-59).
+
+## Back to the UI
+
+Now that we have a Status property on Order, we need to use it in our UI code. Back in the OrderController class we need to set the Status property on the viewmodel to the Status property on the order, both in the MyOrders action and in the Detail action.
+
+```
+        Status = o.Status,
+```
+
+Now we can test the application by adding a bunch of orders and checking their order statuses:
+
+(screenshot)
