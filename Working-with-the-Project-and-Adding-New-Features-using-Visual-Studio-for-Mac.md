@@ -121,7 +121,11 @@ Now that we have a Status property on Order, we need to use it in our UI code. B
 
 Now we can test the application by adding a bunch of orders and checking their order statuses:
 
-(screenshot)
+![My Orders list](https://user-images.githubusercontent.com/782127/64887391-7c177180-d636-11e9-9cd2-1ac6dc2d0c3d.png)
+
+Individual Order Details views display the correct information as well:
+
+![Status on Details page](https://user-images.githubusercontent.com/782127/64887469-aec16a00-d636-11e9-8c63-844f1107ce00.png)
 
 ## Wrapping up
 
