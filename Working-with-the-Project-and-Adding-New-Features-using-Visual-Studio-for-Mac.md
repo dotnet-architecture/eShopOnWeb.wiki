@@ -59,7 +59,7 @@ Now all we need to do is replace the place were `Status` is being set in the vie
 
 Now we can test the UI and verify our message displays as we expect:
 
-(screenshot)
+![Screenshot showing details page](https://user-images.githubusercontent.com/782127/64887469-aec16a00-d636-11e9-8c63-844f1107ce00.png)
 
 ## Update the Model
 
