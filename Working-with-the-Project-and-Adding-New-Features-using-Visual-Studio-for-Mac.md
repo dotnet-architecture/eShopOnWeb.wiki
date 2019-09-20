@@ -49,6 +49,7 @@ private string GetDetailedStatus(string status)
     return "Unknown";
 }
 ```
+**Note: You'll need to add `using System;`**
 
 Now all we need to do is replace the place were `Status` is being set in the viewmodel in the Detail action with a call to this method:
 
@@ -109,6 +110,8 @@ Now all that's left is to call these methods some of the time before saving new 
             order.SetStatusDelivered();
         }
 ```
+**Note: This requires `using System;`**
+
 This will update the status from Pending 2/3 of the time based on the value of the "seconds" component of the current time (0-59).
 
 ## Back to the UI
