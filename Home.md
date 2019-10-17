@@ -6,7 +6,7 @@ Read the [Getting Started for Beginners guide](https://github.com/dotnet-archite
 
 We've created several walkthroughs to help demonstrate how easily you can deploy the eShopOnWeb sample to a variety of different destination hosts and platforms.
 
-1. [Deploying to Azure App Service from Visual Studio](https://github.com/dotnet-architecture/eShopOnWeb/wiki/01.-Deploying-to-Azure-App-Service-from-Visual-Studio)
+1. [Deploying to Azure App Service from Visual Studio](https://github.com/dotnet-architecture/eShopOnWeb/wiki/01a.-Deploying-to-Azure-App-Service-from-Visual-Studio)
 1. [Deploying to Azure App Service from Azure Portal](https://github.com/dotnet-architecture/eShopOnWeb/wiki/02.-Deploying-to-Azure-App-Service-from-Azure-Portal)
 1. [Deploying to Azure App Service from Visual Studio for Mac](https://github.com/dotnet-architecture/eShopOnWeb/wiki/01b.-Deploying-to-Azure-App-Service-from-Visual-Studio-for-Mac)
 1. [Running as a Linux Container locally in Visual Studio](https://github.com/dotnet-architecture/eShopOnWeb/wiki/03a.-Running-Locally-on-a-Linux-Container-from-Visual-Studio)
