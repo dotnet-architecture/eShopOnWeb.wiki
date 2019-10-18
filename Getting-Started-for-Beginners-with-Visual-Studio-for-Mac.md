@@ -1,5 +1,3 @@
-## DRAFT
-
 ## Getting the Code
 
 You can access the eShopOnWeb sample code on your machine by either downloading it as a ZIP file or cloning it using git. In either case, click on the `Clone or download` button on the repository's home page:
