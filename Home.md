@@ -15,3 +15,7 @@ We've created several walkthroughs to help demonstrate how easily you can deploy
 1. [Running as a Linux Container locally in Visual Studio for Mac](https://github.com/dotnet-architecture/eShopOnWeb/wiki/03b.-Running-Locally-on-a-Linux-Container-from-Visual-Studio-for-Mac)
 1. [Deploying as a Windows Container into a Windows Container host in Azure](https://github.com/dotnet-architecture/eShopOnWeb/wiki/06.-Deploying-as-a-Windows-Container-into-a-Windows-Container-host-in-Azure)
 1. [Working with the Project and Adding New Features using Visual Studio for Mac](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Working-with-the-Project-and-Adding-New-Features-using-Visual-Studio-for-Mac)
+
+# Frequently Asked Questions
+
+View the FAQ here
