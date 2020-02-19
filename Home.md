@@ -18,4 +18,4 @@ We've created several walkthroughs to help demonstrate how easily you can deploy
 
 # Frequently Asked Questions
 
-View the FAQ here
+View the FAQ [here](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Frequently-Asked-Questions)
