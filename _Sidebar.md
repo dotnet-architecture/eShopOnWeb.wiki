@@ -6,6 +6,8 @@
 
 ### Getting Started
 
+- [Getting Started for Beginners (with video)](Getting-Started-for-Beginners)
+
 ### Explore
 
 - [Architecture](Architecture)
