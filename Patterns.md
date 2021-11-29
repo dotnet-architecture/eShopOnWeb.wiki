@@ -39,6 +39,10 @@ Using the Specification design pattern and a generic repository that accepts spe
 
 TBD
 
+## Result
+
+TBD
+
 ## Entities
 
 TBD
