@@ -24,7 +24,16 @@ TBD
 
 ## Specification
 
-TBD
+The Specification design pattern encapsulates query details in separate classes as part of the domain model. This pattern can be used to solve the following problems:
+
+- Duplicate query logic throughout the application
+- Growing Repository implementations that keep adding custom query methods
+
+Additionally, individual specifications may be more easily discovered and better-understood than complex LINQ queries littered throughout the application's layers.
+
+A common problem in applications that leverage the repository pattern, especially a generic repository, is the need to add custom repository implementations any time a custom query is required. This is especially problematic in larger applications with dozens or hundreds of entities, since every entity might need to have corresponding custom repository interfaces and implementations to support it.
+
+Using the Specification design pattern and a generic repository that accepts specifications as a means of describing queries typically eliminates this problem completely. In addition to resulting in less code overall, the pattern helps the data access portions of the application to better follow the [SOLID principles](https://deviq.com/principles/solid) of Single Responsibility and Open-Closed. Repositories no longer are responsible for communicating with a data technology **and** formulating specific kinds of queries. And the addition of new queries no longer requires modifying existing data access code, but instead can be achieved purely by adding a new specification class.
 
 ## Guard Clauses
 
