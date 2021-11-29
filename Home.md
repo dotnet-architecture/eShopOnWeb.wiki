@@ -1,8 +1,21 @@
 ## Welcome to the eShopOnWeb wiki!
 
-[<img align="right" width="15%" src="images/eBooks/modern-webapp-aspnet.png">](https://dotnet.microsoft.com/download/e-book/aspnet/pdf)
+[<img align="right" width="20%" src="images/eBooks/modern-webapp-aspnet.png">](https://dotnet.microsoft.com/download/e-book/aspnet/pdf)
 
 Download and read this reference sample's associated e-book, [Architecting Modern Web Applications with ASP.NET Core and Microsoft Azure](https://dotnet.microsoft.com/download/e-book/aspnet/pdf), by [Steve Smith](https://github.com/ardalis).
+
+The book covers the following topics and uses this sample repository to demonstrate and reinforce the material:
+
+- Characteristics of modern web applications
+- Choose between traditional web apps and single page apps
+- Architectural principles
+- Common web application architectures
+- Common client side web technologies
+- Develop ASP.NET Core MVC Apps
+- Work with data in ASP.NET Core
+- Test ASP.NET Core MVC Apps
+- Development process for Azure
+- Azure hosting recommendations for ASP.NET web apps
 
 ## For Beginners
 
