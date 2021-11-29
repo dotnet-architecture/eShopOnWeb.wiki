@@ -1,5 +1,3 @@
-# Walkthroughs
-
 We've created several walkthroughs to help demonstrate how easily you can deploy the eShopOnWeb sample to a variety of different destination hosts and platforms.
 
 1. [Deploying to Azure App Service from Visual Studio](https://github.com/dotnet-architecture/eShopOnWeb/wiki/01a.-Deploying-to-Azure-App-Service-from-Visual-Studio)
