@@ -41,7 +41,17 @@ TBD
 
 ## Result
 
-TBD
+The Result pattern is common in many functional languages, sometimes referred to as Maybe. Some examples include:
+
+- https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/results
+- https://wiki.haskell.org/Maybe
+
+You can see this pattern as work in ASP.NET Core MVC itself, which typically uses some kind of `ActionResult` as the return type from action methods. While it is possible to return an object or a specific result type (for example, `JsonResult`), it is far less flexible. What if there is a validation error? What if the resource in question wasn't found? What if some other kind of exception occurs? By returning an `ActionResult`, individual actions can easily be written such that non-success scenarios can be represented with custom types of responses.
+
+Application services can benefit from this same pattern. Rather than having a service return a `Basket` directly, it might return a `Result<Basket>` which would include the `Basket` instance if successful, but could also return a not found result if appropriate. Or a set of validation errors if the request was incorrectly formatted or out of range.
+
+The eShopOnWeb sample uses [an open source Result package](https://www.nuget.org/packages/Ardalis.Result) for this abstraction. This package includes helper methods that will automatically translate from its own abstractions to ASP.NET Core MVC `ActionResult` instances as well, making it easy to use, especially with ASP.NET Core web APIs.
+
 
 ## Entities
 
