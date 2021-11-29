@@ -1,6 +1,6 @@
 ## Welcome to the eShopOnWeb wiki!
 
-[<img align="right" width="33%" src="images/eBooks/modern-webapp-aspnet.png">](https://dotnet.microsoft.com/download/e-book/aspnet/pdf)
+[<img align="right" width="15%" src="images/eBooks/modern-webapp-aspnet.png">](https://dotnet.microsoft.com/download/e-book/aspnet/pdf)
 
 Download and read this reference sample's associated e-book, [Architecting Modern Web Applications with ASP.NET Core and Microsoft Azure](https://dotnet.microsoft.com/download/e-book/aspnet/pdf), by [Steve Smith](https://github.com/ardalis).
 
