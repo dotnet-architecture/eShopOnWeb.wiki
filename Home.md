@@ -27,6 +27,13 @@ We've created several [walkthroughs](Walkthroughs) to help demonstrate how easil
 
 ## Explore
 
+While the associated e-book covers the general principles and patterns, the specific implementation details for much of the code is included in the source code and explained further here in the wiki:
+
+- [Architecture](Architecture)
+- [Patterns](Patterns)
+- [Code](Code)
+- [Tests](Tests)
+
 ## Frequently Asked Questions
 
 View the FAQ [here](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Frequently-Asked-Questions)
